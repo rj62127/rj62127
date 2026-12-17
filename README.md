@@ -844,11 +844,11 @@ I write about engineering problems I've implemented or explored across backend s
 
 | 🇮🇳 India | 🇬🇧 London | 🇺🇸 New York | 🇺🇸 San Francisco |
 |:---:|:---:|:---:|:---:|
-| **8:29 AM IST** | **2:59 AM** | **9:59 PM** | **6:59 PM** |
+| **3:04 PM IST** | **9:34 AM** | **4:34 AM** | **1:34 AM** |
 
 | 🇦🇪 Dubai | 🇸🇬 Singapore | 🇦🇺 Sydney |
 |:---:|:---:|:---:|
-| **6:59 AM GST** | **10:59 AM SGT** | **1:59 PM** |
+| **1:34 PM GST** | **5:34 PM SGT** | **8:34 PM** |
 
 <!-- GLOBAL-TIME:END -->
 
